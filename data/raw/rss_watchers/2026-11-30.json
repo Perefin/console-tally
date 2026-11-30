@@ -1,0 +1,59 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-11-30T20:51:00Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+      "published": "Mon, 30 Nov 2026 13:09:10 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for The Witcher IP in the run up to the launch of The Witcher 3: Wild Hunt remaster and the announcemen",
+      "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period",
+      "published": "Thu, 26 Nov 2026 11:55:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/jason-lucia-bank.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>UK games retail revenue increased 99% week-on-week to &pound;142 million during Grand Theft Auto 6's three-day launch period.</p> <p><a href=\"https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period\">Read more</a></p>",
+      "title": "NielsenIQ: GTA 6 boosts UK games retail revenue by 99% to £142m during launch period"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gta-6-launch-drives-combined-23m-downloads-of-franchises-mobile-ports-according-to-appmagic",
+      "published": "Thu, 26 Nov 2026 10:07:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/android-gta-vc-mobile-2.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The <a href=\"https://www.gamesindustry.biz/gta-6-hits-379-billion-in-its-first-day-on-sale-becoming-the-biggest-entertainment-launch-in-history\"> record-breaking launch of Grand Theft Auto 6</a> drove a combined 2.3 million downloads of the franchise's mobile ports in its ",
+      "title": "GTA 6 launch drives combined 2.3m downloads of franchise's mobile ports, according to AppMagic"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gaming-sector-to-benefit-from-funding-package-of-over-45m-as-part-of-creative-industries-sector-plan",
+      "published": "Wed, 25 Nov 2026 14:55:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/nathaniel-cherian-2Z9isw4Pamk-unsplash.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Eight games studios will share over &pound;45 million in a government funding package with other creative sectors as part of a wider &pound;500 million investment by UK Research and Innovation (UKRI) in <a href=\"https://www.gamesindustry.biz/ukie-on-what-the",
+      "title": "Gaming sector to benefit from funding package of over £45m as part of Creative Industries Sector Plan"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/uk-mobile-developers-can-now-apply-for-their-share-of-a-260-million-google-settlement",
+      "published": "Tue, 24 Nov 2026 10:50:00 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/google-play.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>UK developers who released games, apps or content on the Google Play Store between August 2018 and July 2026 can now claim for their share of a &pound;260 million settlement agreed in a class action suit earlier this year.</p> <p><a href=\"https://www.gamesindustry.biz/uk-mobile-develo",
+      "title": "UK mobile developers can now apply for their share of a £260 million Google settlement"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/11/rhythm-roguelike-ratatans-previously-cancelled-switch-1-release-is-back-on-the-cards",
+      "published": "Mon, 30 Nov 2026 16:30:00 GMT",
+      "summary": "<p><strong>Looks like Legacy Hardware's back on the menu, boys.</strong></p><p>Earlier this year, the team behind rhythm roguelike <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/ratatan\">Ratatan</a> announced that it was <a href=\"https://www.nintendolife.com/news/2026/04/ratatan-dev-cancels-the-switch-version\">scrapping</a> its announced Switch 1 release to focus on more powerful ha",
+      "title": "Rhythm Roguelike Ratatan's Previously-Cancelled Switch 1 Release Is Back On The Cards"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
