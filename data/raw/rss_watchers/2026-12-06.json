@@ -1,0 +1,52 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-06T16:49:37Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "published": "Fri, 04 Dec 2026 12:15:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Playtika.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk.</p> <p><a href=\"https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk\">Read more</a></p>",
+      "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+      "published": "Thu, 03 Dec 2026 13:05:30 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Sensor Tower estimates that following the launch of Grand Theft Auto 6, player counts for other games declined by 38% on PlayStation and 25% on Xbox, with Call of Duty seeing a 56% and 48% decline respectively.</p> <p><a href=\"https://www.gamesindustry.biz/sensor-tower-",
+      "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+      "published": "Mon, 30 Nov 2026 20:53:30 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/mindseye-update.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (&pound;150 million), as the studio's administrators look to litigation to help repay its creditors.</p> <p><a href=\"https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtub",
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
+      "published": "Fri, 04 Dec 2026 16:45:00 GMT",
+      "summary": "<p><strong>Gotta get those Christmas sales.</strong></p><p>Nintendo and financial technology firm Klarna have today announced a new partnership to bring more flexible payment options to customers in the US and Canada.</p><p>With Christmas around the corner, the companies will be offering customers the option to split their purchase of a Switch 2 console into four interest-free payments. For larger",
+      "title": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out",
+      "published": "Fri, 04 Dec 2026 06:25:00 GMT",
+      "summary": "<p><strong>Have you been able to secure the Special Edition yet?</strong></p><p></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/metroid_ravenous\">Metroid Ravenous</a> for the Switch 2 is almost here, and in the US this week, Nintendo surprised fans with a restock of the Special Edition. This version comes with a copy of the game, a SteelBook and amiibo figure for <strong>$119.",
+      "title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
