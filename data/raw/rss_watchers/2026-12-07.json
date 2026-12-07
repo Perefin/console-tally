@@ -1,0 +1,45 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-07T21:26:30Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "published": "Mon, 07 Dec 2026 12:26:00 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Fortnite set new records over the weekend, drawing more than 19 million concurrent users to <a href=\"https://youtu.be/fK9Yatl18Rk\">its Out of Time event</a>, which concluded with a digital concert by Drake.</p> <p><a href=\"https://www.gamesindustry.biz/epic-says-drakes-fortnite-c",
+      "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "published": "Fri, 04 Dec 2026 12:15:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Playtika.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk.</p> <p><a href=\"https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk\">Read more</a></p>",
+      "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+      "published": "Thu, 03 Dec 2026 13:05:30 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Sensor Tower estimates that following the launch of Grand Theft Auto 6, player counts for other games declined by 38% on PlayStation and 25% on Xbox, with Call of Duty seeing a 56% and 48% decline respectively.</p> <p><a href=\"https://www.gamesindustry.biz/sensor-tower-",
+      "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe",
+      "published": "Mon, 07 Dec 2026 18:30:00 GMT",
+      "summary": "<p><strong>Update: It's almost time.</strong></p><p>We've been keeping an eye out for news of Nintendo's playable and electric ocarinas going on sale in Europe for a good while now. It looks like sales are just around the corner, but you're going to need to jump through some hoops if you want to get your hands on one.</p><p>Both the Nintendo playable model and HORI electric version will initially ",
+      "title": "Order Invites For Zelda Playable & Electric Ocarinas Will Be Going Out Tomorrow (Europe)"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
