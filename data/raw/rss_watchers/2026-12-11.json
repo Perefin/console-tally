@@ -1,0 +1,52 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-11T01:07:38Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+      "published": "Thu, 10 Dec 2026 11:03:10 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Tencent has invested <a href=\"https://staticctf.ubisoft.com/8aefmxkxpxwl/1YxqsD2lzGGP0kvbkOhAzN/d50e4d1b5347d4c5ad87302aa3204a34/PR_09_12_2026_EN_-_vF.pdf\">an additional &euro;448 million in Ubisoft</a>, of which &euro;350 million is in its subsidiary Vantage Stu",
+      "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "published": "Mon, 07 Dec 2026 12:26:00 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Fortnite set new records over the weekend, drawing more than 19 million concurrent users to <a href=\"https://youtu.be/fK9Yatl18Rk\">its Out of Time event</a>, which concluded with a digital concert by Drake.</p> <p><a href=\"https://www.gamesindustry.biz/epic-says-drakes-fortnite-c",
+      "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "published": "Fri, 04 Dec 2026 12:15:50 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Playtika.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk.</p> <p><a href=\"https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk\">Read more</a></p>",
+      "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
+      "published": "Thu, 10 Dec 2026 15:15:00 GMT",
+      "summary": "<p><strong>A monster hit.</strong></p><p><a href=\"https://www.famitsu.com/article/202612/96837\">Famitsu</a> has provided our latest look at the boxed charts for Japan, and would you believe it, <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/dragon-quest-monsters-the-withered-world\">Dragon Quest Monsters: The Withered World</a> has absolutely annihilated the competition (quick, act s",
+      "title": "Japanese Charts: Dragon Quest Monsters Destroys GTA 6 And Legend Of Zelda: Ocarina Of Time"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/new-professor-layton-game-has-already-cleared-half-a-million-sales",
+      "published": "Thu, 10 Dec 2026 13:30:00 GMT",
+      "summary": "<p><strong>A solid start.</strong></p><p>Developer Level-5 has <a href=\"https://x.com/L5_layton/status/2130968850430845145\">announced</a> that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/professor-layton-and-the-new-world-of-steam\">Professor Layton and The New World of Steam</a> has already surpassed <strong>500,000 units sold</strong>.</p><p>The game launched on <strong>9th Dece",
+      "title": "New Professor Layton Game Has Already Cleared Half A Million Sales"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
