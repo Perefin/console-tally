@@ -1,7 +1,7 @@
 {
   "articles": [],
   "error": "Unexpected status 404 from https://www.famitsu.com/ranking/",
-  "fetched_at": "2026-12-12T01:11:14Z",
+  "fetched_at": "2026-12-12T23:42:33Z",
   "source_key": "famitsu_ranking",
   "source_url": "https://www.famitsu.com/ranking/",
   "status": "fetch_failed"

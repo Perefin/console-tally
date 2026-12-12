@@ -9,7 +9,7 @@
       "url": "https://www.nintendolife.com/feeds/news"
     }
   ],
-  "fetched_at": "2026-12-12T01:11:17Z",
+  "fetched_at": "2026-12-12T23:42:33Z",
   "matches": [
     {
       "feed": "GamesIndustry.biz",
@@ -31,6 +31,13 @@
       "published": "Mon, 07 Dec 2026 12:26:00 +0000",
       "summary": "<img src=\"https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Fortnite set new records over the weekend, drawing more than 19 million concurrent users to <a href=\"https://youtu.be/fK9Yatl18Rk\">its Out of Time event</a>, which concluded with a digital concert by Drake.</p> <p><a href=\"https://www.gamesindustry.biz/epic-says-drakes-fortnite-c",
       "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "published": "Sat, 12 Dec 2026 04:30:00 GMT",
+      "summary": "<p><strong>Bond's mission gets underway on Switch 2 next March.</strong></p><p>IO Interactive hasn't slowed down since the launch of the <em>excellent</em> <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/007-first-light\">007 First Light</a>, with regular game updates and free content.</p><p>With this in mind, it's this week updating the game with new free DLC titled '<strong>You Only",
+      "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales"
     }
   ],
   "note": "Items flagged for manual review. No automatic fact emission.",
