@@ -1,0 +1,38 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-12T01:11:17Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+      "published": "Fri, 11 Dec 2026 13:51:40 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.</p> <p><a href=\"https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold\">Read more</a></p>",
+      "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+      "published": "Thu, 10 Dec 2026 11:03:10 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Tencent has invested <a href=\"https://staticctf.ubisoft.com/8aefmxkxpxwl/1YxqsD2lzGGP0kvbkOhAzN/d50e4d1b5347d4c5ad87302aa3204a34/PR_09_12_2026_EN_-_vF.pdf\">an additional &euro;448 million in Ubisoft</a>, of which &euro;350 million is in its subsidiary Vantage Stu",
+      "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "published": "Mon, 07 Dec 2026 12:26:00 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Fortnite set new records over the weekend, drawing more than 19 million concurrent users to <a href=\"https://youtu.be/fK9Yatl18Rk\">its Out of Time event</a>, which concluded with a digital concert by Drake.</p> <p><a href=\"https://www.gamesindustry.biz/epic-says-drakes-fortnite-c",
+      "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
