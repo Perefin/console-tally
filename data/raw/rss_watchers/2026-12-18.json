@@ -1,0 +1,52 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-18T14:41:53Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+      "published": "Fri, 18 Dec 2026 09:22:40 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.</p> <p><a href=\"https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-l",
+      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "published": "Tue, 15 Dec 2026 14:07:20 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam.</p> <p><a href=\"https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-yea",
+      "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary": "<p><strong>Another win for the series.</strong></p><p>Atlus has announced that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/persona-3-reload\">Persona 3 Reload</a> has now surpassed 4 million units sold since its launch on 2nd February 2024 (23rd October 2025 on Switch 2).</p><p>It's another solid milestone for the series that continues to demonstrate its enduring popularity. To ce",
+      "title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone",
+      "published": "Thu, 17 Dec 2026 15:30:00 GMT",
+      "summary": "<p><strong>The Queen's Gambit.</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/queens-domain\">Queen's Domain</a> has to be one of the biggest surprises of the year. This first-person <a href=\"https://www.pushsquare.com/games/ps1/kings_field_ii\">King's Field</a>-like from developer Freshly Baked burst onto the scene in late October, and the chatter surrounding it hasn't",
+      "title": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
+      "published": "Thu, 17 Dec 2026 14:45:00 GMT",
+      "summary": "<p><strong>See you Layton, Alligaton.</strong></p><p>We are back with another look at the Japanese physical charts from <a href=\"https://www.famitsu.com/article/202612/97691\">Famitsu</a>, and a couple of new releases have shaken up the standings this time.</p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/professor-layton-and-the-new-world-of-steam\">Professor Layton and The New W",
+      "title": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
