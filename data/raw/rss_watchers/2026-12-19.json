@@ -1,0 +1,52 @@
+{
+  "feeds": [
+    {
+      "label": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed/news"
+    },
+    {
+      "label": "Nintendo Life hardware",
+      "url": "https://www.nintendolife.com/feeds/news"
+    }
+  ],
+  "fetched_at": "2026-12-19T13:52:23Z",
+  "matches": [
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+      "published": "Fri, 18 Dec 2026 15:12:30 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).</p> <p><a href=\"https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports\">Read more",
+      "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+      "published": "Fri, 18 Dec 2026 09:22:40 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.</p> <p><a href=\"https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-l",
+      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
+    },
+    {
+      "feed": "GamesIndustry.biz",
+      "link": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "published": "Tue, 15 Dec 2026 14:07:20 +0000",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam.</p> <p><a href=\"https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-yea",
+      "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
+      "published": "Fri, 18 Dec 2026 14:45:00 GMT",
+      "summary": "<p><strong>The name's Bond 2.0.</strong></p><p>IO Interactive and Amazon MGM Studios have confirmed that a sequel to <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/007-first-light\">007 First Light</a> is now in development.</p><p>While the first game has yet to hit Switch 2 (look out for it on <strong>18th March 2027</strong>), its success elsewhere has lead to over 5 million units ",
+      "title": "007 First Light Sequel Is Now In Development At IO Interactive"
+    },
+    {
+      "feed": "Nintendo Life hardware",
+      "link": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary": "<p><strong>Another win for the series.</strong></p><p>Atlus has announced that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/persona-3-reload\">Persona 3 Reload</a> has now surpassed 4 million units sold since its launch on 2nd February 2024 (23rd October 2025 on Switch 2).</p><p>It's another solid milestone for the series that continues to demonstrate its enduring popularity. To ce",
+      "title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold"
+    }
+  ],
+  "note": "Items flagged for manual review. No automatic fact emission.",
+  "source_key": "rss_watchers"
+}
